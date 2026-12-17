@@ -1,0 +1,237 @@
+# ChatType changelog
+
+Everything new in [ChatType](https://chattype.ai), newest first. The same list, with pictures, is at [chattype.ai/changelog](https://chattype.ai/changelog).
+
+## 2.18 · Monitor
+
+*8 December 2026*
+
+Monitor watches your live apps day and night. It finds what is broken or unsafe, explains it in plain words, and prepares the fix in a copy of your app with a short video. Nothing changes until you approve. Monitor is included in Pro, Teams and Enterprise.
+
+- **New:** Monitor sits in the sidebar. Add any app you built in ChatType, or any other app by its address.
+- **New:** Uptime, errors and speed are checked every few minutes, with a health score for each app.
+- **New:** A daily security scan looks for secret keys, files that should never be public, risky code and packages with known flaws. It is free and uses no AI.
+- **New:** Fix it prepares the change in a copy of your app, builds it and records a short video. You approve it before it goes live.
+- **New:** Review with ChatType agent: when you ask, the agent reads your code like a security reviewer on Claude's best model, and points to the exact lines.
+- **New:** Versions lets you put an earlier version of your app back live in one click.
+
+## 2.17 · Multitask, more reliable
+
+*3 December 2026*
+
+Multitask now handles bigger requests and always tells you what it did. Ask for five or six things at once and they are grouped into three helpers that build at the same time. When a message is really one piece of work, the chat says so and runs it as one task.
+
+- **Improved:** Ask for 4 or more things and they are grouped into 3 helpers, like "About + Blog pages". Nothing is left out.
+- **Improved:** When a message is one piece of work, a short note says it runs as one task.
+- **Improved:** Messages that ran with helpers say Multitask underneath, not Build.
+- **Fixed:** A message sent with the Multitask chip on now always runs as Multitask, even right after an update.
+
+## 2.16 · Multitask
+
+*2 December 2026*
+
+Turn on Multitask and one message is split into parts that helpers build at the same time, right inside the chat. You watch every helper's steps live, and when they are all done the chat puts the parts together and answers once.
+
+[Watch the clip](https://chattype.ai/images/changelog/multitask.mp4)
+
+- **New:** Multitask sits next to Build and Plan in the + menu.
+- **New:** A card above the message box shows each helper working, with its own steps and time, and Stop all.
+- **New:** When every helper is done, the chat finishes the shared files, checks the parts together and answers once.
+- **Improved:** The mode you are in now shows as a chip before the model. Tap it to change mode.
+
+## 2.15 · Import from anywhere
+
+*30 November 2026*
+
+A new Import page brings your existing work into ChatType in one place: a GitHub repository, a .zip file, a project from another AI builder, a screenshot or a spreadsheet. The chat starts and the live preview opens as soon as the import finishes.
+
+- **New:** Move projects from Lovable, Bolt, Base44, Replit or v0 with their .zip or GitHub repository.
+- **New:** Moving from another builder? Ask for free migration help right from the Import page.
+- **New:** An Import section in the + menu, with new Build and Plan icons.
+- **Improved:** Pasted screenshots are resized before they are sent, so they send much faster.
+- **Improved:** Change GitHub access now opens GitHub's repository picker directly.
+- **Fixed:** A picture you send now shows once in the chat, not twice while it sends.
+- **Fixed:** The + menu opens downward when there is no room above, so Build and Plan stay on screen.
+
+## 2.14 · `@ask` and `@task` helpers
+
+*29 November 2026*
+
+Type @ in the Studio chat to call a helper. `@ask` answers questions about your project without changing any files. `@task` hands a focused job to a helper agent that works on it and reports back.
+
+- **New:** Find the helpers in the @ menu by typing ask or task.
+- **New:** Upload project (.zip) in the Studio + menu turns a .zip into a new project without leaving Studio.
+- **Improved:** Uploaded .zip projects keep their images and fonts, so pictures show in the preview.
+- **Improved:** The Thinking label moves on during a long first step, so the chat never looks frozen.
+- **Improved:** The GitHub docs were rewritten with short clips, tables and troubleshooting.
+- **Fixed:** Each reply shows one Live preview link, even while the reply is still being written.
+
+## 2.13 · Teams and Enterprise
+
+*28 November 2026*
+
+Workspaces now have the controls teams and companies need: roles for every member, two-factor sign-in, company login with SSO and an audit log of who did what and when.
+
+- **New:** Workspace roles: admin, editor and viewer.
+- **New:** Two-factor authentication on every sign-in, with recovery codes.
+- **New:** Company login (SSO) for Enterprise workspaces. Admins can remove it and set it up again.
+- **New:** An audit log that shows who did what in the workspace, and when.
+- **New:** An Enterprise page where you can book a demo.
+- **New:** Teams and Enterprise docs, with screenshots of every setting.
+- **Improved:** Billing and workspace integrations are managed by admins only.
+
+## 2.12 · Simpler pricing
+
+*28 November 2026*
+
+The plans page is one clear grid. Pro is $12 a month, Teams is $39 a month for up to 15 seats, and Enterprise adds SSO, the audit log and dedicated onboarding. Yearly plans cost less per month.
+
+- **New:** New accounts get their first month of Pro for $6.
+- **New:** Pay as you go: add credits whenever you need more builds, with no renewals.
+- **Improved:** Yearly billing costs less per month on every paid plan.
+- **Improved:** The Terms of Service and Privacy Policy were rewritten in plain language.
+
+## 2.11 · GitHub, all the way in
+
+*26 November 2026*
+
+Work with your repository without leaving Studio. Open pull requests, see issues and CI checks, get told when new commits land, and pick a branch when you import. Next-step cards in the chat show what to do after each change.
+
+- **New:** Pull requests, issues and CI checks in Studio, with alerts for new commits.
+- **New:** Choose a branch when you import, and switch branches from the GitHub bar.
+- **New:** Before a push, pick a new branch or main with one tap.
+- **New:** Next-step cards appear in the chat, right under the reply they belong to.
+- **Improved:** Images and fonts now push and pull with GitHub, so imported sites keep their pictures.
+- **Improved:** If a preview fails to build or stays blank, Studio shows the error with a Fix with AI button.
+- **Improved:** A cleaner Studio chat: lighter text, a New message pill when you are scrolled up and a redesigned Files changed card.
+- **Improved:** New, simpler log in, sign up and password reset pages.
+- **Fixed:** Chat text is no longer cut off when the chat pane is narrow.
+
+## 2.10 · Install any npm library
+
+*25 November 2026*
+
+When your app needs a library, the agent asks first. Tap Allow and it is installed and the preview updates, or tap Deny and the agent finds another way.
+
+- **New:** A message rail beside the chat to jump to any earlier message, plus a jump to latest button.
+- **New:** One-click GitHub buttons in Studio.
+- **Improved:** Imported projects that keep their app in a sub-folder now preview with all their styles.
+- **Improved:** The email verification code copies with one tap and pastes even with extra spaces.
+- **Fixed:** Import from GitHub on the home screen works again.
+
+## 2.9 · See each step as it works
+
+*18 November 2026*
+
+The chat now shows the agent's work as clear steps with plain names while it runs, then folds them away when it is done, so the answer is easy to find.
+
+- **New:** Customers in Brazil can pay with Pix, for plans and top-ups.
+- **Improved:** New model menus on Home and in Studio.
+- **Improved:** A refreshed look for Home, Projects and Studio.
+- **Improved:** Search shows your recent projects and highlights what matches.
+- **Improved:** Projects you work on move to the top of the sidebar, and the order you drag them into is kept.
+
+## 2.8 · Supabase and MCP tools in Studio
+
+*16 November 2026*
+
+Connect a Supabase project from the More menu or from a card in the chat. Once you allow it, the agent can read and change your database for you. You can also switch on MCP tools for each project.
+
+- **New:** ChatType now speaks Portuguese (Brazil), Spanish, German and Turkish. Pick a language in the footer or in Settings.
+- **New:** Connect GitHub from a card in the chat, link a repository and push into a folder.
+- **New:** MCP tools in Settings under Models, with a project picker.
+- **Improved:** Settings and billing open in a centered window over the page you are on.
+- **Improved:** The Studio top bar keeps Preview, Share and Publish in view and moves the rest into a menu.
+
+## 2.7 · Live Edit
+
+*13 November 2026*
+
+Point at anything in the preview, type the change next to it and send. The agent gets a screenshot and the details of what you picked, so small visual fixes take one message.
+
+- **New:** A Files tab shows every image in your project as a grid, with search and click to enlarge.
+- **New:** Export a project's code as a .zip from the code panel.
+- **Improved:** File names now show on the agent's read and edit steps.
+- **Improved:** Simpler Share and Publish panels.
+
+## 2.6 · A new chattype.ai and full docs
+
+*11 November 2026*
+
+The website was redesigned from the top, and ChatType now has full documentation at /docs. The Help page has search, topic cards and links into the docs.
+
+- **New:** A Product page that walks through plan, explore, files, code, preview and publish.
+- **New:** A Plans page with monthly and yearly prices and a full comparison table.
+- **New:** A Community page for meetups, workshops and hackathons.
+- **Improved:** A calmer home screen: a centered greeting and message box, with recent projects below.
+- **Improved:** One menu across the site that works on every phone from 320px wide.
+
+## 2.5 · Bring a project in as a .zip
+
+*8 November 2026*
+
+Drop a .zip of an existing project on the home screen. ChatType unpacks it into a project with a live preview, and the agent reads it before you ask for changes.
+
+- **New:** Apps you build can have real sign-in, and each user only sees their own data.
+- **Improved:** Imported apps with their own page routing now show every page in the preview.
+- **Improved:** A chat that stops updating refreshes itself.
+
+## 2.4 · Pull from GitHub, file by file
+
+*6 November 2026*
+
+Bring in new GitHub commits without losing your own edits. You review every file and choose what to keep before anything is written. The agent can also work with GitHub from the chat, and pushes and pull requests only run when you confirm.
+
+- **New:** A Models page in Settings.
+- **New:** Drag projects in the sidebar into the order you like.
+- **Improved:** Dark mode is now a soft charcoal that is easier on the eyes.
+- **Fixed:** Messages with only an image no longer cause problems later in the chat.
+- **Fixed:** A project chat no longer loads forever. If it cannot connect, you can reconnect.
+
+## 2.3 · Queue your follow-ups
+
+*4 November 2026*
+
+Keep typing while the agent works. Your follow-up messages wait in a queue that shows how many are lined up, and each one goes out when the last task ends.
+
+- **New:** A to-do checklist shows the agent's plan as it works through it.
+- **New:** Email preferences: choose which emails you get, with one-click unsubscribe.
+- **Improved:** Small requests are built in one pass.
+- **Improved:** Your model choice is remembered across new chats and projects.
+- **Improved:** The tablet and phone preview sizes work for every project.
+- **Fixed:** Send is never locked when you reopen a project.
+
+## 2.2 · Faster Studio
+
+*24 October 2026*
+
+Projects open fast and you can switch between them without the chat reloading. The preview now shows code changes on its own, with no manual refresh.
+
+- **New:** A simpler Integrations page, with switches for what GitHub may do: issues, pull requests and pushes.
+- **Improved:** Usage shows your newest activity first, with the exact cost.
+- **Improved:** The finish sound only plays on the tab that sent the task, and only when you are away from the chat.
+
+## 2.1 · Publish with your own domain
+
+*17 October 2026*
+
+Publish a Studio project to a live link in one step, and connect your own domain with live DNS status and automatic www redirects. Unpublish at any time.
+
+- **New:** Share a project with a join link or email invites.
+- **New:** Preview your app at desktop, tablet and phone sizes.
+- **New:** Studio works on phones and tablets, with a Chat and Preview switch.
+- **New:** Drag the divider between chat and preview to resize, or past the edge to hide the chat.
+- **Improved:** Projects in the sidebar show when the agent is working on them.
+
+## 2.0 · The new Studio
+
+*15 October 2026*
+
+Studio puts your projects, the chat and a live preview side by side. Choose Build to make changes or Plan to think it through first, and follow the agent's to-do list as it works.
+
+- **New:** A review-style diff with file cards, line numbers and colored changes.
+- **New:** An address bar in the preview, with back, forward, reload and open in a new tab.
+- **New:** Connect GitHub in one click, on every plan.
+- **Improved:** GitHub pushes go to a new branch by default, and you confirm before anything is overwritten.
+- **Improved:** Change plans in place, and yearly plans get their credits every month.
+- **Improved:** New projects open faster from Home.
