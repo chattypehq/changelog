@@ -2,6 +2,19 @@
 
 Everything new in [ChatType](https://chattype.ai), newest first. The same list, with pictures, is at [chattype.ai/changelog](https://chattype.ai/changelog).
 
+## 2.19 · Free plan changes
+
+*21 December 2026*
+
+Free now runs the projects you bring in: a ZIP file or a GitHub repository opens with a live preview. Free includes 2 projects and a $2.50 gift towards builds each month. When you need more, upgrade to Pro or add credits.
+
+- **New:** Imported projects, from a ZIP file or GitHub, now open with a live preview on Free.
+- **Changed:** Free includes 2 projects. Built, imported and GitHub projects all count. Projects you already have stay open, with their previews.
+- **Changed:** With 2 projects, the Send button on Home shows a lock and opens Upgrade. You can also delete a project to make room.
+- **Changed:** The Free gift is now $2.50 towards builds each month (250 credits), down from $5. When it runs out, upgrade or add credits to keep building.
+- **New:** A preview of a Free project opened in its own tab shows a small Built with ChatType badge.
+- **Fixed:** A ZIP that can't be imported no longer leaves an empty project behind.
+
 ## 2.18 · Monitor
 
 *8 December 2026*
