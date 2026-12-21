@@ -2,6 +2,19 @@
 
 Everything new in [ChatType](https://chattype.ai), newest first. The same list, with pictures, is at [chattype.ai/changelog](https://chattype.ai/changelog).
 
+## 2.20 · New models and credit warnings
+
+*22 December 2026*
+
+CT Lite now runs on Claude Sonnet 5.5, CT Pro on Claude Opus 5.5 and CT Max on GPT-6.3 Astra. Claude Opus 5.6 and Claude Sonnet 5.6 are here too. When your credits run low, ChatType tells you before you send, and a task that runs out of credits pauses with your work saved.
+
+- **Changed:** CT Lite now runs on Claude Sonnet 5.5, CT Pro on Claude Opus 5.5 and CT Max on GPT-6.3 Astra. Free builds with CT Lite.
+- **New:** Claude Opus 5.6 sits right under the CT models in the model menu, marked New. On paid plans.
+- **New:** Claude Sonnet 5.6 is under Add models. On paid plans.
+- **New:** With 20 credits or less, a card above the chat box says you're almost out, with Add credits and Upgrade. You can still send.
+- **New:** When credits run out in the middle of a task, the task pauses and your work so far is saved. Add credits and press Continue to pick up where it stopped.
+- **Improved:** When you're almost out, Home shows what is left this month, and the credits bar in the model menu turns orange.
+
 ## 2.19 · Free plan changes
 
 *21 December 2026*
