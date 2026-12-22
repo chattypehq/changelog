@@ -2,6 +2,17 @@
 
 Everything new in [ChatType](https://chattype.ai), newest first. The same list, with pictures, is at [chattype.ai/changelog](https://chattype.ai/changelog).
 
+## 2.22 · Streamlit apps in the live preview
+
+*22 December 2026*
+
+Streamlit apps now run in the live preview, next to Flask, FastAPI and Django. Import the project and the preview starts by itself, with its pages and live updates. On every plan, Free included.
+
+- **New:** Streamlit apps open in the live preview. ChatType finds the file you would pass to streamlit run, and the side menu lists your other pages.
+- **New:** Change the code and the page updates in the preview, as it does when you run Streamlit yourself.
+- **Improved:** More real Python projects start: apps that use Tortoise ORM, Django apps that read their allowed hosts from a setting, and Flask apps started through manage.py.
+- **Improved:** When an old package can't install on Python 3.12, the preview names the package and its version, so you know what to update.
+
 ## 2.21 · Python apps in the live preview
 
 *22 December 2026*
@@ -11,7 +22,7 @@ Flask, FastAPI and Django apps now run in the live preview. Import your Python p
 - **New:** Flask, FastAPI and Django apps open in the live preview. ChatType finds how your app starts and installs its packages for you.
 - **New:** Each Python preview gets its own test database, with the tables your app's migrations make. Your real database is never touched.
 - **New:** Settings your code needs, like API keys, show up so you can add test values. A missing secret key gets a safe stand-in, so the app still starts.
-- **Improved:** When a Python project can't run, the preview says why: for example, a folder missing from the upload, or a tool the preview doesn't run yet, like Streamlit.
+- **Improved:** When a Python project can't run, the preview says why: for example, a folder missing from the upload, or a tool the preview doesn't run yet, like Gradio.
 
 ## 2.20 · New models and credit warnings
 
