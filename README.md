@@ -2,6 +2,17 @@
 
 Everything new in [ChatType](https://chattype.ai), newest first. The same list, with pictures, is at [chattype.ai/changelog](https://chattype.ai/changelog).
 
+## 2.21 · Python apps in the live preview
+
+*22 December 2026*
+
+Flask, FastAPI and Django apps now run in the live preview. Import your Python project from a ZIP file or GitHub, press Run, and use it like any other app, with its own test database. On every plan, Free included.
+
+- **New:** Flask, FastAPI and Django apps open in the live preview. ChatType finds how your app starts and installs its packages for you.
+- **New:** Each Python preview gets its own test database, with the tables your app's migrations make. Your real database is never touched.
+- **New:** Settings your code needs, like API keys, show up so you can add test values. A missing secret key gets a safe stand-in, so the app still starts.
+- **Improved:** When a Python project can't run, the preview says why: for example, a folder missing from the upload, or a tool the preview doesn't run yet, like Streamlit.
+
 ## 2.20 · New models and credit warnings
 
 *22 December 2026*
