@@ -2,6 +2,17 @@
 
 Everything new in [ChatType](https://chattype.ai), newest first. The same list, with pictures, is at [chattype.ai/changelog](https://chattype.ai/changelog).
 
+## 2.23 · PHP and Laravel apps in the live preview
+
+*22 December 2026*
+
+Laravel apps and plain PHP sites now run in the live preview. Import your project from a ZIP file or GitHub and the preview starts by itself, with its own MySQL or SQLite test database. On every plan, Free included.
+
+- **New:** Laravel apps open in the live preview. ChatType installs the Composer packages, sets up the app key, runs your migrations and seeders, and builds your Vite CSS and scripts.
+- **New:** Plain PHP sites run too. ChatType finds the folder to serve, and a site that uses MySQL gets its own database, filled from the .sql files in your project.
+- **New:** Each preview gets its own MySQL (MariaDB) or SQLite test database. Your real database is never touched.
+- **New:** The ChatType agent builds and fixes your app in PHP. Edit a Blade view and the page updates; add a migration and it runs by itself.
+
 ## 2.22 · Streamlit apps in the live preview
 
 *22 December 2026*
