@@ -6,7 +6,7 @@ Everything new in [ChatType](https://chattype.ai), newest first. The same list, 
 
 *22 December 2026*
 
-Flask, FastAPI and Django apps now run in the live preview. Import your Python project from a ZIP file or GitHub, press Run, and use it like any other app, with its own test database. On every plan, Free included.
+Flask, FastAPI and Django apps now run in the live preview. Import your Python project from a ZIP file or GitHub and the preview starts by itself. Use it like any other app, with its own test database. On every plan, Free included.
 
 - **New:** Flask, FastAPI and Django apps open in the live preview. ChatType finds how your app starts and installs its packages for you.
 - **New:** Each Python preview gets its own test database, with the tables your app's migrations make. Your real database is never touched.
