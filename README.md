@@ -2,6 +2,17 @@
 
 Everything new in [ChatType](https://chattype.ai), newest first. The same list, with pictures, is at [chattype.ai/changelog](https://chattype.ai/changelog).
 
+## 2.24 · Java and Spring Boot apps in the live preview
+
+*23 December 2026*
+
+Spring Boot apps now run in the live preview, in Java or Kotlin, built with Maven or Gradle. Import your project from a ZIP file or GitHub and the preview builds and starts it by itself, with its own test database. On every plan, Free included.
+
+- **New:** Spring Boot apps open in the live preview. ChatType builds them with Maven or Gradle on Java 21, and your API, pages and forms work as they do on your own computer.
+- **New:** A React, Vite or Next.js website next to your Spring Boot API runs too: the site and the API start together in one preview.
+- **New:** Each preview gets its own test database, and your Flyway or Liquibase migrations run on it by themselves. Your real database is never touched.
+- **New:** The ChatType agent builds and fixes your app in Java or Kotlin. Edit a template and the page updates; change the code and the app rebuilds, with any compile error shown in the preview.
+
 ## 2.23 · PHP and Laravel apps in the live preview
 
 *22 December 2026*
