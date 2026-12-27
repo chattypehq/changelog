@@ -2,6 +2,19 @@
 
 Everything new in [ChatType](https://chattype.ai), newest first. The same list, with pictures, is at [chattype.ai/changelog](https://chattype.ai/changelog).
 
+## 2.25 · iPhone and Android apps on every paid plan
+
+*27 December 2026*
+
+Ask for an iPhone or Android app and ChatType builds a real phone app in your own code, with Expo and React Native. Try it in a phone frame in Studio, open it on your own phone, then build it for TestFlight, the App Store and Google Play. On Pro, Teams and Enterprise.
+
+- **New:** Phone apps for iPhone and Android. Say "an iPhone app for my gym" and the agent builds the screens, tabs and data in Expo and React Native, in code you own.
+- **New:** The preview shows your app in a real phone frame: iPhone 18 Pro, Galaxy S26, Pixel 10, iPads, and foldables like iPhone Duo and Galaxy Z Fold 7, open or folded. Turn it sideways, switch to dark mode, take a screenshot or record the screen.
+- **New:** Open on your phone: scan the QR code with Expo Go and the app runs on your own iPhone or Android phone.
+- **New:** Build sends the iPhone app to TestFlight with your Apple Developer account, then to App Store review. The Android app installs from a link first, then goes to Google Play.
+- **Improved:** Import an Expo app you already have from a ZIP file or GitHub, and it opens as a phone app, with the phone frame and the QR code.
+- **Changed:** On the Free plan, asking for a phone app tells you it starts with Pro, and offers a web app that works well on phones instead.
+
 ## 2.24 · Java and Spring Boot apps in the live preview
 
 *23 December 2026*
