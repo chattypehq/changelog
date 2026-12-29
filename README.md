@@ -2,6 +2,31 @@
 
 Everything new in [ChatType](https://chattype.ai), newest first. The same list, with pictures, is at [chattype.ai/changelog](https://chattype.ai/changelog).
 
+## 2.27 · TestFlight inside Studio
+
+*29 December 2026*
+
+Invite testers to your iPhone app without leaving ChatType. After the build reaches Apple, the TestFlight section in the Build menu shows where Apple is with it, invites testers by email, turns on a public link and sends the build to Apple's beta review. It all runs on Apple's own App Store Connect, with your Apple Developer account. On Pro, Teams and Enterprise.
+
+- **New:** Build, then iPhone, then TestFlight: the section shows Apple's status for your build, from processing to beta review to "Testers can install it now".
+- **New:** Invite testers by email. Apple sends each one an invite, and they install your app with Apple's TestFlight app. See who was invited and who installed it, and remove anyone.
+- **New:** Turn on a public link with one switch, and share it with anyone who should try the app.
+- **New:** Fill in Apple's test details once: what testers should try and who Apple can contact. ChatType then puts the build in a ChatType testers group and sends it to Apple's beta review.
+
+## 2.26 · Multiplayer: build one app as a team
+
+*28 December 2026*
+
+Share a project and build it together. Each person works with the AI in their own version, adds finished work to the app, and the project owner decides what goes live. On Teams and Enterprise.
+
+- **New:** Share a project by email or link, and choose who can edit and who can only look.
+- **New:** A new task in a shared project starts as your own version, with its own chat and preview. Add to the app combines it with your teammates' work. If two people changed the same lines, you choose, and you can undo it.
+- **New:** The Team board shows what is to do, who is working on what, what is ready to check and what is in the app.
+- **New:** Your AI can ask a teammate's AI how their part works before it builds on it. It only reads their work and never changes it.
+- **New:** Click any part of the app to leave a comment, mention a teammate, or ask the AI to do what the comment says.
+- **New:** When a teammate presses Publish, the work goes to the project owner. The owner tries it, reads the changed lines, and approves it or sends it back with a note.
+- **New:** See how many credits each person used, and set a monthly limit for each one.
+
 ## 2.25 · iPhone and Android apps on every paid plan
 
 *27 December 2026*
