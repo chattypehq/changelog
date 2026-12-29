@@ -2,6 +2,18 @@
 
 Everything new in [ChatType](https://chattype.ai), newest first. The same list, with pictures, is at [chattype.ai/changelog](https://chattype.ai/changelog).
 
+## 2.28 · Phone app builds go through the owner
+
+*29 December 2026*
+
+In a shared phone app, Build now works like Publish: a teammate sends the build to the project owner, the owner tries it and approves it, and it builds on the owner's own Expo, Apple and Google accounts. So every build that reaches testers or the stores goes out under the owner's name. On Teams and Enterprise.
+
+- **New:** A teammate presses Build and picks iPhone to TestFlight, an Android app file or Google Play. They see what goes in the build, add a note, and send it to the owner.
+- **New:** The owner sees "Tom wants to build for iPhone" in Changes, tries the app in a phone frame, and presses Approve and build or Send back with a note.
+- **New:** On Approve and build, the teammate's work goes into the app and the build starts on the owner's accounts. The owner's Build menu says who asked for it and when it was approved.
+- **New:** The teammate's chat says when the build was sent and when it was approved.
+- **Improved:** In a shared app, only the owner can build, invite TestFlight testers or send the app to the App Store.
+
 ## 2.27 · TestFlight inside Studio
 
 *29 December 2026*
