@@ -2,6 +2,17 @@
 
 Everything new in [ChatType](https://chattype.ai), newest first. The same list, with pictures, is at [chattype.ai/changelog](https://chattype.ai/changelog).
 
+## 2.30 · Failed phone builds, in plain words
+
+*1 January 2027*
+
+When an Android or iPhone build fails, the Build menu now says what went wrong in one plain line, shows the log lines where the build stopped, and tells you what to do next. For problems in the code, Fix in chat sends it all to ChatType, which fixes the code. On Pro, Teams and Enterprise.
+
+- **Improved:** A failed build says what went wrong in one line, like "A library in your app needs a newer Expo than your app uses", with the log lines where it stopped and a link to the full log.
+- **New:** Fix in chat sits next to Build again. It sends the problem and the log lines to your chat, and ChatType fixes the code. Then press Build again.
+- **Improved:** When the problem is on Apple's or Expo's side, like an Apple agreement to accept or no Expo builds left, it says there's nothing to change in your code and links to the right page.
+- **Improved:** A failed hand-off to TestFlight is explained the same way.
+
 ## 2.29 · iPhone setup in three steps
 
 *1 January 2027*
