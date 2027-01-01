@@ -2,6 +2,17 @@
 
 Everything new in [ChatType](https://chattype.ai), newest first. The same list, with pictures, is at [chattype.ai/changelog](https://chattype.ai/changelog).
 
+## 2.31 · Phone-only features, named in the preview
+
+*1 January 2027*
+
+When your phone app uses notifications, maps or Face ID, the phone preview now names them and says they work properly only on a real phone. Open on your phone shows the QR code, so you can try them there. The camera works right in the preview with your webcam. On Pro, Teams and Enterprise.
+
+- **New:** A line above the phone frame names the phone-only features your app uses: notifications, maps and Face ID.
+- **New:** Open on your phone, right in that line, shows the QR code to try them on a real phone.
+- **New:** The camera works in the preview with your computer's webcam. Your browser asks first.
+- **Improved:** ChatType reads it from your app's libraries, so it only shows what your app really uses. × hides it for that project until the app adds another one.
+
 ## 2.30 · Failed phone builds, in plain words
 
 *1 January 2027*
