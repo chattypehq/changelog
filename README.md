@@ -2,6 +2,18 @@
 
 Everything new in [ChatType](https://chattype.ai), newest first. The same list, with pictures, is at [chattype.ai/changelog](https://chattype.ai/changelog).
 
+## 2.29 · iPhone setup in three steps
+
+*1 January 2027*
+
+Getting your first iPhone build ready is now a short guide in the Build menu. It walks you through your Apple Developer account, a key for ChatType and your app in App Store Connect, and does as much of the work as Apple allows. ChatType never asks for your Apple password. On Pro, Teams and Enterprise.
+
+- **New:** Build, then iPhone, then Set up iPhone app opens a three-step guide that shows where you are and what comes next.
+- **Improved:** Drop in the key file Apple gives you. ChatType reads the Key ID from the file name, so you only paste the Issuer ID.
+- **Improved:** ChatType registers your app's bundle ID, then gives you every value for App Store Connect's New App form, each with a Copy button.
+- **Improved:** After you make the app in App Store Connect, the guide notices by itself within seconds and takes you to Build for iPhone. No need to press Build again.
+- **Improved:** If the key's role is too low, the guide says so and shows how to make one with the App Manager role.
+
 ## 2.28 · Phone app builds go through the owner
 
 *29 December 2026*
